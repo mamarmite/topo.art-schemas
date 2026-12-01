@@ -2,7 +2,7 @@
 
 ## Schéma
 
-### Exposition
+### Exposition `http://kg.artsdata.ca/resource/ExhibitionEvent`
 
 Cet exemple de données structurées décrit à la fois l’exposition, avec son horaire et son lieu, ainsi que l’œuvre qui est exposée. Le lien entre l’exposition et l’œuvre est articulé avec la propriété `workFeatured`.
 
@@ -113,7 +113,7 @@ Cet exemple de données structurées décrit à la fois l’exposition, avec son
 </script>
 ```
 
-### Vernissage
+### Vernissage `http://kg.artsdata.ca/resource/SocialEvent`
 
 Dans cet exemple, étant donné qu’un vernissage est un événement social célébrant une nouvelle exposition (plutôt que l’exposition elle-même), le type `SocialEvent` est plus approprié que le type `ExhibitionEvent`. Le lien entre le vernissage et l’exposition auquel il se réfère est articulé avec la propriété `about`, qui pointe vers l’identifiant pérenne de l’exposition.
 
@@ -128,23 +128,22 @@ Dans cet exemple, étant donné qu’un vernissage est un événement social cé
    "about": "http://topo.art/r/t1",
    "startDate": "2023-05-25T17:00:00-04:00",
    "endDate": "2023-05-25T19:00:00-04:00",
-   "location":
-         {
-            "@type": "Place",
-            "name": "La Vitrine",
-            "address": {
-               "@type": "PostalAddress",
-               "addressLocality": "Montréal",
-               "addressRegion": "QC",
-               "postalCode": "H2T 3B2",
-               "streetAddress": "5445 avenue de Gaspé",
-               "addressCountry": "CA"
-                                    },
-            "sameAs":[
+   "location": {
+        "@type": "Place",
+        "name": "La Vitrine",
+        "address": {
+           "@type": "PostalAddress",
+           "addressLocality": "Montréal",
+           "addressRegion": "QC",
+           "postalCode": "H2T 3B2",
+           "streetAddress": "5445 avenue de Gaspé",
+           "addressCountry": "CA"
+                                },
+        "sameAs":[
                "http://kg.artsdata.ca/resource/K2-5987",
                "http://www.wikidata.org/entity/Q135649429"
-                               ]
-              },
+               ]
+   },
    "eventStatus": "https://schema.org/EventScheduled",
    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
    "url": "https://topo.art/programmation/4-heures-michel-huneault-et-johann-maze/",
@@ -159,6 +158,20 @@ Dans cet exemple, étant donné qu’un vernissage est un événement social cé
          "http://www.wikidata.org/entity/Q107051816"]
                       }],
    "isAccessibleForFree": "true"
+}
+</script>
+```
+
+### Webinaire `http://kg.artsdata.ca/resource/EducationEvent`
+
+```
+<script type="application/ld+json">
+{
+   "@context": "http://schema.org",
+   "@type": "Event",
+   "@id": "https://topo.art/programmation/4-heures-michel-huneault-et-johann-maze/#vernissage",
+   "additionalType": "http://kg.artsdata.ca/resource/EducationEvent",
+   //[...]
 }
 </script>
 ```
