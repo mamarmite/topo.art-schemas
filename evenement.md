@@ -21,12 +21,12 @@ Cet exemple de données structurées décrit à la fois l’exposition, avec son
     "endDate": "2023-07-30",
     "repeatFrequency": "P1W",
     "byDay": [
-      "http://schema.org/Monday",
-      "http://schema.org/Tuesday",
-      "http://schema.org/Wednesday",
-      "http://schema.org/Thursday",
-      "http://schema.org/Friday",
-      "http://schema.org/Saturday"
+      "https://schema.org/Monday",
+      "https://schema.org/Tuesday",
+      "https://schema.org/Wednesday",
+      "https://schema.org/Thursday",
+      "https://schema.org/Friday",
+      "https://schema.org/Saturday"
     ],
     "startTime": "10:00:00",
     "endTime": "17:00:00",
